@@ -31,7 +31,7 @@
   <ul>
     <li><code>READ_MEDIA_IMAGES</code> / <code>READ_EXTERNAL_STORAGE</code> (Android 12 and below): Used solely to read your device's Screenshots/images folder for offline OCR indexing and to delete screenshots you explicitly delete or mark for Auto-Clean.</li>
     <li><code>USE_BIOMETRIC</code>: Used strictly to lock and unlock your local Private Vault via Android's system biometric prompt. ShotVault never accesses or stores biometric templates.</li>
-    <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used only for payment processing (Google Play Billing or PhonePe Payment Gateway) and ads on the free tier (Google Mobile Ads adaptive banners, frequency-capped interstitials, and optional rewarded ads). Core OCR scanning, search, and Private Vault work 100% offline.</li>
+    <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used only for payment processing (Google Play Billing or Razorpay) and ads on the free tier (Google Mobile Ads adaptive banners, frequency-capped interstitials, and optional rewarded ads). Core OCR scanning, search, and Private Vault work 100% offline.</li>
   </ul>
 
   <h2>4. Data Retention, Deletion, Uninstall &amp; Reinstall Behavior</h2>
@@ -42,11 +42,13 @@
     <li><strong>Reinstalling:</strong> After reinstalling, tap <strong>Scan Screenshots</strong> to rebuild your local OCR index from your Gallery. Custom titles created prior to uninstall cannot be recovered after a clean uninstall. On Google Play, tap <strong>Restore Purchases</strong> to restore Pro access.</li>
   </ul>
 
-  <h2>5. Third-Party Services</h2>
+  <h2>5. Third-Party Services &amp; SDK Data Disclosures</h2>
+  <p>While ShotVault itself never collects or uploads your screenshots, OCR text, or custom titles, the following third-party SDKs integrated into the app may automatically collect standard device and telemetry data (encrypted in transit via HTTPS):</p>
   <ul>
     <li><strong>Google ML Kit (On-Device):</strong> Runs locally on your device without uploading images.</li>
-    <li><strong>Google Play Billing</strong> (<code>googlePlay</code> flavor): Handles in-app purchases under Google's Privacy Policy.</li>
-    <li><strong>PhonePe Payment Gateway &amp; Google Mobile Ads</strong> (<code>phonepe</code> Indus flavor): Handle UPI checkout and optional rewarded ads under their respective privacy policies.</li>
+    <li><strong>Google Mobile Ads (AdMob):</strong> On the free tier, Google Mobile Ads may collect and share <em>Approximate Location</em> (IP-based), <em>Device or other IDs</em> (Android Advertising ID), <em>App Interactions</em> (ad views/clicks), and <em>Crash Logs / Diagnostics</em> for ad serving, analytics, and fraud prevention. You can reset or opt out of personalized ads in Android Settings &rarr; Privacy &rarr; Ads.</li>
+    <li><strong>Google Play Billing</strong> (<code>googlePlay</code> flavor): Processes in-app purchases and subscriptions (<em>Purchase History</em>) under Google's Privacy Policy.</li>
+    <li><strong>Razorpay</strong> (<code>phonepe</code> Indus flavor): Processes UPI/Card checkout under Razorpay's Privacy Policy.</li>
   </ul>
 
   <h2>6. Contact Us</h2>
